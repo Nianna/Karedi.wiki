@@ -22,7 +22,7 @@ If you go to the last line (use mouse wheel or "↓" arrow), it should look like
 
 ### Displaying chosen section of the song
 
-Till now we were displaying song line by line. The visible part of the song was automatically determinated based on the notes in the line. However you can also view any section on the song.
+Till now we were displaying song line by line. The visible part of the song was automatically determined based on the notes in the line. However you can also view any section on the song.
 
 Firstly, try playing around with mouse wheel and various combinations of "alt", "ctrl" and "shift". You will zoom in/out and move the displayed section in various ways.
 
@@ -44,11 +44,11 @@ You can press "shift" and click on some rectangle representing line other than c
 
 You may also manually increase or decrease the visible range by dragging the right or left side of the rectangle with black border.
 
-### Identifying repeating part
+### Identify repeating part
 
 This song has multiple vocals. For now we will focus on finishing the female one. If you listen to the whole song, you will notice that the female basically sings the same chorus several times.
 
-Using one of the methods described above, please move to where the next chorus starts - part of the song with beats around 1530 - 1650.
+Using one of the methods described above, please move to where the next chorus starts - part of the song with beats around 1530 - 1650. The beats numbers are below the editor (as marked in the picture).
 
 ![finishing_first_track_beats_1550](https://github.com/Nianna/Karedi/assets/31940002/067f3d76-973a-4569-9963-21743165c892)
 
@@ -57,7 +57,7 @@ There is no point in adding each note manually once again if we can just copy wh
 
 But first let's identify where the chorus begins. Add a new note and place its beginning in the beat where the chorus starts. Anything else does not matter - this note is just a marker note, will be removed later anyway.
 
-### Copying song part
+### Copy repeating part
 
 First let's select the chorus that we want to copy. To do so you can either:
 <br>
@@ -70,11 +70,13 @@ Either way your selection should look like this:
 
 To copy the selected notes just press "ctrl" + "c".
 
-### Pasting copied part
+### Paste copied part
 
 Please go to your marker note (it should start in beat number 1537). Select it and delete it (just press "delete" button). Now the thick vertical line should be in beat 1537, like in the picture:
 
 ![finishing_first_track_ready_to_paste](https://github.com/Nianna/Karedi/assets/31940002/e79eb74d-9d31-4ed3-9610-11c907c5df6e)
+
+If it's not in the right beat, just click on the editor in the right place to move it.
 
 Now press "ctrl" + "v" to paste the copied part of the song. The first pasted note will begin in the chosen beat - 1537.
 
