@@ -45,6 +45,8 @@ To determine the length we will repeat the following steps:
 
 Repeat these steps until you found the optimal length.
 
+Please note that "alt" + "↓" plays not only the last beat of the note but also 2 beats after it. That's why it's ok if you hear the vowel only at the beginning of this playback. The most important thing is whether you hear the vowel or not.
+
 In this case when you play the last beat of the note, you can still hear the vowel. However, when you make it one beat longer, the vowel is no longer audible when playing the last beat - you hear just "n" sound. Therefore the correct length is 3.
 
 ### Determine the beggining of the next note
