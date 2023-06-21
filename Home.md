@@ -1,3 +1,6 @@
 Welcome to the Karedi wiki!
 
-Here you will find the tutorial explaining how to create the song.
+This site is deprecated and will be removed.
+
+Please go to the new version of Karedi's wiki:
+https://karedi.gitbook.io/karedi/
